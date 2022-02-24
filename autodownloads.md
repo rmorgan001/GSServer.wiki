@@ -1,1 +1,1 @@
-[GS Server version: 1.0.3.7](https://github.com/rmorgan001/GSServer/releases/download/v1.0.3.7/ASCOMGSServer1037Setup.zip) 
+[GS Server version: 1.0.4.1](https://github.com/rmorgan001/GSServer/releases/download/v1.0.4.1/ASCOMGSServer1041Setup.zip) 
